@@ -1,0 +1,228 @@
+{
+  "date": "2026-11-30",
+  "generatedAt": "2026-11-30T14:00:25.559Z",
+  "summary": "今日从公开信号中按来源质量、热度和可验证性筛选出 3 个待验证方向。所有方向均需先确认付费意愿。",
+  "opportunities": [
+    {
+      "id": 1,
+      "title": "abhigyanpatwari/GitN",
+      "category": "开发工具",
+      "market": "国内外均可验证",
+      "tags": [
+        "开发工具",
+        "GitHub",
+        "待验证"
+      ],
+      "summary": "围绕“abhigyanpatwari/GitN”验证可收费的小型服务",
+      "description": "GitHub 出现了“abhigyanpatwari/GitNexus: GitNexus: The Zero-Server Code Intelligence Engine ”这一公开信号。该信号只能说明相关主题受到关注，尚不能证明用户愿意付费；建议先用访谈或手工服务验证。",
+      "painPoint": "目标用户可能需要更省时地处理与“abhigyanpatwari/GitN”相关的工作",
+      "stage": "待验证",
+      "targetCustomer": "正在公开讨论或使用相关方案的 GitHub 用户",
+      "reachChannel": "从来源页面及相关社区筛选并联系前 10 位活跃用户",
+      "facts": [
+        "GitHub 出现相关公开信号",
+        "公开热度为 49002"
+      ],
+      "assumptions": [
+        "目标用户存在可量化的时间或成本损失",
+        "至少部分用户愿意为更省时的方案付费"
+      ],
+      "validationWindow": "48–72小时",
+      "validationBudget": "≤500元",
+      "validationPlan": [
+        "整理一页服务说明或样例",
+        "联系10位具体潜在用户",
+        "提出明确测试价格并索取订金或书面承诺"
+      ],
+      "path": [
+        "整理一页服务说明或样例",
+        "联系10位具体潜在用户",
+        "提出明确测试价格并索取订金或书面承诺"
+      ],
+      "successCriteria": "10位有效沟通对象中至少3位愿意继续试用，且至少1位接受付费测试",
+      "stopCondition": "联系20位目标用户后仍无人愿意访谈，或10次访谈均否认该问题",
+      "pricingHypothesis": "首轮测试价99–499元，按节省的一次人工服务时间校准",
+      "revenueModel": "按次服务或小额订阅，价格尚待验证",
+      "timeToRevenue": "48–72小时验证",
+      "startupCost": "≤500元",
+      "risks": [
+        "公开热度不等于真实付费需求"
+      ],
+      "confidence": 5,
+      "difficulty": 3,
+      "potential": 10,
+      "competition": "未知，待验证",
+      "evidence": "GitHub 的公开页面提供了该主题的真实信号；当前证据仅支持关注度，不支持收入判断。",
+      "sources": [
+        {
+          "title": "abhigyanpatwari/GitNexus: GitNexus: The Zero-Server Code Intelligence Engine ",
+          "url": "https://github.com/abhigyanpatwari/GitNexus"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "Banned from Google?",
+      "category": "SaaS工具",
+      "market": "国内外均可验证",
+      "tags": [
+        "SaaS工具",
+        "Hacker News",
+        "待验证"
+      ],
+      "summary": "围绕“Banned from Google?”验证可收费的小型服务",
+      "description": "Hacker News 出现了“Banned from Google?”这一公开信号。该信号只能说明相关主题受到关注，尚不能证明用户愿意付费；建议先用访谈或手工服务验证。",
+      "painPoint": "目标用户可能需要更省时地处理与“Banned from Google?”相关的工作",
+      "stage": "待验证",
+      "targetCustomer": "正在公开讨论或使用相关方案的 Hacker News 用户",
+      "reachChannel": "从来源页面及相关社区筛选并联系前 10 位活跃用户",
+      "facts": [
+        "Hacker News 出现相关公开信号",
+        "公开热度为 730"
+      ],
+      "assumptions": [
+        "目标用户存在可量化的时间或成本损失",
+        "至少部分用户愿意为更省时的方案付费"
+      ],
+      "validationWindow": "48–72小时",
+      "validationBudget": "≤500元",
+      "validationPlan": [
+        "整理一页服务说明或样例",
+        "联系10位具体潜在用户",
+        "提出明确测试价格并索取订金或书面承诺"
+      ],
+      "path": [
+        "整理一页服务说明或样例",
+        "联系10位具体潜在用户",
+        "提出明确测试价格并索取订金或书面承诺"
+      ],
+      "successCriteria": "10位有效沟通对象中至少3位愿意继续试用，且至少1位接受付费测试",
+      "stopCondition": "联系20位目标用户后仍无人愿意访谈，或10次访谈均否认该问题",
+      "pricingHypothesis": "首轮测试价99–499元，按节省的一次人工服务时间校准",
+      "revenueModel": "按次服务或小额订阅，价格尚待验证",
+      "timeToRevenue": "48–72小时验证",
+      "startupCost": "≤500元",
+      "risks": [
+        "公开热度不等于真实付费需求"
+      ],
+      "confidence": 5,
+      "difficulty": 2,
+      "potential": 10,
+      "competition": "未知，待验证",
+      "evidence": "Hacker News 的公开页面提供了该主题的真实信号；当前证据仅支持关注度，不支持收入判断。",
+      "sources": [
+        {
+          "title": "Banned from Google?",
+          "url": "https://bannedfromgoogle.com/"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "Anthropic has made a",
+      "category": "SaaS工具",
+      "market": "国内外均可验证",
+      "tags": [
+        "SaaS工具",
+        "Hacker News",
+        "待验证"
+      ],
+      "summary": "围绕“Anthropic has made a”验证可收费的小型服务",
+      "description": "Hacker News 出现了“Anthropic has made a major breakthrough in theoretical cryptanalysis”这一公开信号。该信号只能说明相关主题受到关注，尚不能证明用户愿意付费；建议先用访谈或手工服务验证。",
+      "painPoint": "目标用户可能需要更省时地处理与“Anthropic has made a”相关的工作",
+      "stage": "待验证",
+      "targetCustomer": "正在公开讨论或使用相关方案的 Hacker News 用户",
+      "reachChannel": "从来源页面及相关社区筛选并联系前 10 位活跃用户",
+      "facts": [
+        "Hacker News 出现相关公开信号",
+        "公开热度为 527"
+      ],
+      "assumptions": [
+        "目标用户存在可量化的时间或成本损失",
+        "至少部分用户愿意为更省时的方案付费"
+      ],
+      "validationWindow": "48–72小时",
+      "validationBudget": "≤500元",
+      "validationPlan": [
+        "整理一页服务说明或样例",
+        "联系10位具体潜在用户",
+        "提出明确测试价格并索取订金或书面承诺"
+      ],
+      "path": [
+        "整理一页服务说明或样例",
+        "联系10位具体潜在用户",
+        "提出明确测试价格并索取订金或书面承诺"
+      ],
+      "successCriteria": "10位有效沟通对象中至少3位愿意继续试用，且至少1位接受付费测试",
+      "stopCondition": "联系20位目标用户后仍无人愿意访谈，或10次访谈均否认该问题",
+      "pricingHypothesis": "首轮测试价99–499元，按节省的一次人工服务时间校准",
+      "revenueModel": "按次服务或小额订阅，价格尚待验证",
+      "timeToRevenue": "48–72小时验证",
+      "startupCost": "≤500元",
+      "risks": [
+        "公开热度不等于真实付费需求"
+      ],
+      "confidence": 5,
+      "difficulty": 2,
+      "potential": 10,
+      "competition": "未知，待验证",
+      "evidence": "Hacker News 的公开页面提供了该主题的真实信号；当前证据仅支持关注度，不支持收入判断。",
+      "sources": [
+        {
+          "title": "Anthropic has made a major breakthrough in theoretical cryptanalysis",
+          "url": "https://twitter.com/AndrewCurran_/status/2127127873802911864"
+        }
+      ]
+    }
+  ],
+  "trending": [
+    {
+      "owner": "slidevjs",
+      "repo": "slidev",
+      "description": "Presentation Slides for Developers",
+      "url": "https://github.com/slidevjs/slidev",
+      "starsToday": 49684,
+      "language": "TypeScript"
+    },
+    {
+      "owner": "DeusData",
+      "repo": "codebase-memory-mcp",
+      "description": "Local code intelligence for developers and AI agents. Connect code, docs and infrastructure in a persistent graph, with CBM Lens, MCP tools, agent integrations and change-aware test selection.",
+      "url": "https://github.com/DeusData/codebase-memory-mcp",
+      "starsToday": 49362,
+      "language": "C"
+    },
+    {
+      "owner": "JuliaLang",
+      "repo": "julia",
+      "description": "The Julia Programming Language",
+      "url": "https://github.com/JuliaLang/julia",
+      "starsToday": 49312,
+      "language": "Julia"
+    },
+    {
+      "owner": "abhigyanpatwari",
+      "repo": "GitNexus",
+      "description": "GitNexus: The Zero-Server Code Intelligence Engine ",
+      "url": "https://github.com/abhigyanpatwari/GitNexus",
+      "starsToday": 49002,
+      "language": "TypeScript"
+    },
+    {
+      "owner": "pixijs",
+      "repo": "pixijs",
+      "description": "The HTML5 Creation Engine: Create beautiful digital content with the fastest, most flexible 2D WebGL renderer.",
+      "url": "https://github.com/pixijs/pixijs",
+      "starsToday": 48962,
+      "language": "TypeScript"
+    },
+    {
+      "owner": "paperless-ngx",
+      "repo": "paperless-ngx",
+      "description": "A community-supported supercharged document management system: scan, index and archive all your documents",
+      "url": "https://github.com/paperless-ngx/paperless-ngx",
+      "starsToday": 48814,
+      "language": "Python"
+    }
+  ]
+}
